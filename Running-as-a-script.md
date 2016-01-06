@@ -111,8 +111,12 @@ exit 0
 * Make it executable 
 `chmod a+x iLocator.sh`
 
-* 
-a. Start it `./iLocator.sh start`
-b. Stop it `./iLocator.sh stop`
-c. Restart it `./iLocator.sh restart`
-d. Check if it's running `./iLocator.sh status`
+* Commands:
+
+  *  Start it `./iLocator.sh start`
+
+  *  Stop it `./iLocator.sh stop`
+
+  * Restart it `./iLocator.sh restart`
+
+  * Check if it's running `./iLocator.sh status`
