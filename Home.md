@@ -15,7 +15,11 @@ It needs the [Geopy](https://pypi.python.org/pypi/geopy) library for calculating
 
 ***
 ## Creating a script to start/stop/view status:
-**Just edit 'dir=' to reflect the location in which you have iLocatorBridge installed**
+
+* Create a .sh script somewhere on your machine
+`nano iLocator.sh`
+
+* Paste the script bellow in it 
 
 ```#!/bin/sh
 ### BEGIN INIT INFO
@@ -115,3 +119,15 @@ case "$1" in
 esac
 
 exit 0
+```
+
+* Edit 'dir=' to reflect the location in which you have iLocatorBridge installed
+
+* Make it executable 
+`chmod a+x iLocator.sh`
+
+* 
+a. Start it `./iLocator.sh start`
+b. Stop it `./iLocator.sh stop`
+c. Restart it `./iLocator.sh restart`
+d. Check if it's running `./iLocator.sh status`
