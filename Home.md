@@ -6,10 +6,6 @@ iLocatorBridge means to bridge iCloud to OpenHAB for users of iOS devices, which
 It needs the [Geopy](https://pypi.python.org/pypi/geopy) library for calculating when the user enters in a specific geofence, and the awesome [pyiCloud](https://github.com/picklepete/pyicloud) library for connecting to iCloud and pulling a current iOS device's location.
 
 ***
-## ToDo:
-1. Implement a mechanism for multiple users
-
-***
 ## Known Issues:
 1. pyiCloud has an issue with persisting cookies for the iCloud connection, so each time the script connects to iCloud, the user receives an email from Apple. iLocatorBridge uses some clever programming to connect only once, then persists the connection, so the user only receives the said email only when he/she starts iLocator.py
 
