@@ -1,5 +1,7 @@
 ***
-## Creating a script to start/stop/view status:
+# Creating a script to start/stop/view status:
+
+**This script can be used to run iLocatorBridge at boot**
 
 * Create a .sh script somewhere on your machine
 `nano iLocator.sh`
