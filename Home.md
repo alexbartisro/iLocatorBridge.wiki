@@ -15,7 +15,7 @@ It needs the [Geopy](https://pypi.python.org/pypi/geopy) library for calculating
 
 ***
 ## Creating a script to start/stop/view status:
-### Just edit 'dir=' to reflect the location in which you have iLocatorBridge installed
+**Just edit 'dir=' to reflect the location in which you have iLocatorBridge installed**
 
 ```#!/bin/sh
 ### BEGIN INIT INFO
