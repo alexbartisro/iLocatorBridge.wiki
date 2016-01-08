@@ -122,3 +122,12 @@ exit 0
   * Restart it `./iLocator.sh restart`
 
   * Check if it's running `./iLocator.sh status`
+
+###To run at boot:
+* Copy your script to init.d:
+
+  * `cp iLocator.sh /etc/init.d/`
+
+* Update defaults:
+  
+  * `sudo update-rc.d iLocator.sh defaults`
